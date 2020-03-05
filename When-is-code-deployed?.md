@@ -21,4 +21,3 @@ git push origin v1.0.0
 
 * [More on git tagging](https://git-scm.com/book/en/v2/Git-Basics-Tagging)
 * [More on git remote](https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes)
-* [The gitflow model](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
